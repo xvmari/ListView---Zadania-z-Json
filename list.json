@@ -1,19 +1,19 @@
 {
     "list": [
     {
-        "nazwa": "mlemmlem",
-        "obraz": "link",
-        "opis": "fbjewfe"
+        "nazwa": "101 Switching Protocols",
+        "obraz": "https://http.cat/images/101.jpg",
+        "opis": "The HTTP 101 Switching Protocols response code indicates a protocol to which the server switches. The protocol is specified in the Upgrade request header received from a client.The server includes in this response an Upgrade response header to indicate the protocol it switched to.The process is described in the following article: Protocol upgrade mechanism"
     },
     {
-        "nazwa": "mlemmrwelem",
-        "obraz": "linrewk",
-        "opis": "fbtrjewfe"
+        "nazwa": "102 Processing",
+        "obraz": "https://http.cat/images/102.jpg",
+        "opis": "The HTTP 102 Processing informational status response code indicates to client that a full request has been received and the server is working on it. This status code is only sent if the server expects the request to take significant time. It tells the client that your request is not dead yet."
     },
     {
-        "nazwa": "mlemmlem",
-        "obraz": "link",
-        "opis": "fbjewfe"
+        "nazwa": "408 Request Timeout",
+        "obraz": "https://http.cat/images/408.jpg",
+        "opis": "The HTTP 408 Request Timeout response status code means that the server would like to shut down this unused connection. It is sent on an idle connection by some servers, even without any previous request by the client.A server should send the "close" Connection header field in the response, since 408 implies that the server has decided to close the connection rather than continue waiting."
     }
     ]
 }
